@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+frontend/dist/
+frontend/dist-ssr/
+backend/campusly-backend/target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-prod.properties
+
+# Logs
+*.log
+logs/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+
+# Private backend configuration
+backend/campusly-backend/src/main/resources/application.properties
+
+# Database backup containing test data
+database/campusly_backup.sql
