@@ -3,6 +3,7 @@ package com.campusly.backend.config;
 
 import com.campusly.backend.service.JwtAuthenticationFilter;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
@@ -28,18 +29,21 @@ public class SecurityConfig {
 
     private final JwtAuthenticationFilter jwtAuthenticationFilter;
 
+    @Value("${CAMPUSLY_FRONTEND_URL:http://localhost:5173}")
+    private String frontendUrl;
+
     public SecurityConfig(JwtAuthenticationFilter jwtAuthenticationFilter) {
         this.jwtAuthenticationFilter = jwtAuthenticationFilter;
     }
 
-    // Allow our React frontend to communicate with Spring Boot
+    // Configure access for local and deployed React frontends
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
 
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                List.of("http://localhost:5173")
+                List.of("http://localhost:5173", frontendUrl)
         );
 
         configuration.setAllowedMethods(
@@ -88,14 +92,11 @@ public class SecurityConfig {
 
                 .authorizeHttpRequests(auth -> auth
 
-                        // Allow browser CORS preflight requests
                         .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
 
-                        // Registration and login are public
                         .requestMatchers(HttpMethod.POST, "/api/students").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/login").permitAll()
 
-                        // All other endpoints require authentication
                         .anyRequest().authenticated()
                 )
 
