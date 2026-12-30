@@ -96,6 +96,7 @@ public class SecurityConfig {
 
                         .requestMatchers(HttpMethod.POST, "/api/students").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/login").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/hello").permitAll()
 
                         .anyRequest().authenticated()
                 )
