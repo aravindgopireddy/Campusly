@@ -1,6 +1,6 @@
 
-// Base URL of our Spring Boot backend
-const API_BASE_URL = "http://localhost:8080";
+// Use the deployed backend in production and localhost during development
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8080";
 
 // Reusable function for sending requests to Campusly
 export async function apiRequest(endpoint, options = {}) {
@@ -10,20 +10,15 @@ export async function apiRequest(endpoint, options = {}) {
 
     // Send the request to Spring Boot
     const response = await fetch(`${API_BASE_URL}${endpoint}`, {
-
-        // Keep the original request options
         ...options,
 
-        // Add required headers
         headers: {
             "Content-Type": "application/json",
 
-            // Attach JWT only when a token exists
             ...(token ? {
                 Authorization: `Bearer ${token}`
             } : {}),
 
-            // Preserve any custom headers
             ...options.headers,
         },
     });
