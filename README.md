@@ -1,139 +1,75 @@
-# Campusly – College Student Community Platform
+# Campusly 🎓
 
-Campusly is a full-stack college community platform designed to connect students, encourage collaboration, and create a shared digital campus experience.
+**A Student Social Networking Platform**
 
-Students can interact through posts, discover other students, join study groups, and stay updated with campus activities.
+Campusly is a full-stack social networking platform designed to connect college students, encourage collaboration, share knowledge, and build campus communities.
 
-## Features
+🌐 **Live Demo:** https://campuslyy-rouge.vercel.app
 
-- **Authentication:** Student registration and login with JWT-based authentication.
-- **Student Profiles:** View and update student profile information.
-- **Social Feed:** Create, edit, and delete posts.
-- **Interactions:** Like and comment on posts.
-- **Student Discovery:** Search for other students and follow them.
-- **Saved Posts:** Bookmark posts for later.
-- **Notifications:** Receive activity notifications.
-- **Study Groups:** Create, edit, delete, join, and leave study groups.
-- **Security:** Password hashing and authenticated API access.
+📂 **GitHub Repository:** https://github.com/aravindgopireddy/Campusly
 
-## Technology Stack
+## ✨ Features
 
-### Frontend
+- User registration and secure login with JWT authentication
+- Student profile management
+- Create and manage posts
+- Like and comment on posts
+- Bookmark posts
+- Follow and connect with students
+- Search for students
+- Notifications
+- Create, join, and manage study groups
+
+## 🛠️ Tech Stack
+
+**Frontend**
 - React.js
 - JavaScript
 - HTML5
 - CSS3
 - Vite
-- React Router
 
-### Backend
+**Backend**
 - Java
 - Spring Boot
 - Spring Security
-- Spring Data JPA
-- Hibernate
 - JWT Authentication
-- Maven
+- REST APIs
 
-### Database
+**Database**
 - MySQL
 
-### Development Tools
-- Visual Studio Code
-- Git
-- GitHub
-- Postman
+**Tools & Deployment**
+- Git and GitHub
+- VS Code
+- Vercel
+- Railway
 
-## Project Structure
+## 🏗️ Architecture
 
-```text
-Campusly/
-├── backend/
-│   └── campusly-backend/
-├── frontend/
-│   ├── public/
-│   └── src/
-├── .gitignore
-└── README.md
-```
+React frontend communicates with the Spring Boot backend through REST APIs. The backend handles authentication, business logic, and database operations.
 
-## Running the Project Locally
+## 🚀 Live Application
 
-### Prerequisites
+Visit Campusly:
 
-- Java 25 or compatible configured JDK
-- Node.js and npm
-- MySQL 8
-- Git
+https://campuslyy-rouge.vercel.app
 
-### 1. Clone the repository
+Create an account and explore the platform.
 
-```bash
-git clone https://github.com/aravindgopireddy/Campusly.git
-cd campusly
-```
+## 🎯 Project Objective
 
-### 2. Set up the database
+The goal of Campusly is to create a collaborative digital environment where students can connect, share ideas, discover study groups, and interact with their college community.
 
-Create a MySQL database:
-
-```sql
-CREATE DATABASE campusly_db;
-```
-
-Configure your local database credentials and JWT secret in:
-
-`backend/campusly-backend/src/main/resources/application.properties`
-
-Do not commit real credentials or secrets.
-
-### 3. Run the backend
-
-```bash
-cd backend/campusly-backend
-```
-
-Windows:
-
-```powershell
-.\mvnw.cmd spring-boot:run
-```
-
-Backend runs at:
-
-`http://localhost:8080`
-
-### 4. Run the frontend
-
-Open another terminal:
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Frontend runs at:
-
-`http://localhost:5173`
-
-## Security
-
-- Passwords are hashed before storage.
-- Protected API endpoints use JWT authentication.
-- Private configuration files and local database backups are excluded from Git.
-
-## Project Status
-
-Core frontend and backend functionality has been implemented. Production builds have been tested successfully.
-
-## Author
+## 👨‍💻 Developer
 
 **Gopireddy Venkata Aravind Kumar Reddy**
 
-- GitHub: [@aravindgopireddy](https://github.com/aravindgopireddy)
-- LinkedIn: [aravindgopireddy000](https://www.linkedin.com/in/aravindgopireddy000/)
+B.Tech Student | ECE with CSE Minor
+
+- GitHub: https://github.com/aravindgopireddy
+- LinkedIn: https://www.linkedin.com/in/aravindgopireddy000/
 
 ---
 
-*Built as a full-stack learning and portfolio project.*
+*Built with Java, Spring Boot, React, and MySQL.*
