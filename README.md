@@ -35,7 +35,7 @@ Campusly is a full-stack social networking platform designed to connect college 
 ![Campusly Create Post](screenshots/Create%20post.png)
 
 ### Study Groups
-![Campusly Study Groups](screenshots/study-groups.png)
+![Campusly Study Groups](screenshots/Study%20groups.png)
 
 ## 🛠️ Tech Stack
 
