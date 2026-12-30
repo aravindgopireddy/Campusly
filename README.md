@@ -14,7 +14,6 @@ Students can interact through posts, discover other students, join study groups,
 - **Saved Posts:** Bookmark posts for later.
 - **Notifications:** Receive activity notifications.
 - **Study Groups:** Create, edit, delete, join, and leave study groups.
-- **Group Messaging:** Communicate within study groups.
 - **Security:** Password hashing and authenticated API access.
 
 ## Technology Stack
@@ -48,20 +47,12 @@ Students can interact through posts, discover other students, join study groups,
 ## Project Structure
 
 ```text
-campusly/
+Campusly/
 ├── backend/
 │   └── campusly-backend/
-│       ├── src/
-│       ├── pom.xml
-│       ├── mvnw
-│       └── mvnw.cmd
 ├── frontend/
 │   ├── public/
-│   ├── src/
-│   ├── package.json
-│   └── vite.config.js
-├── database/
-├── docs/
+│   └── src/
 ├── .gitignore
 └── README.md
 ```
@@ -78,7 +69,7 @@ campusly/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/campusly.git
+git clone https://github.com/aravindgopireddy/Campusly.git
 cd campusly
 ```
 
