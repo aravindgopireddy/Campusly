@@ -1,6 +1,6 @@
 
 // Use the deployed backend in production and localhost during development
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8080";
+const API_BASE_URL = "https://campusly-production-3659009d.up.railway.app";
 
 // Reusable function for sending requests to Campusly
 export async function apiRequest(endpoint, options = {}) {
